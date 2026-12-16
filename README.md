@@ -144,6 +144,7 @@ Study on the go:
 
 - [FINRA Gateway App](https://apps.apple.com/us/app/finra-gateway/id1502809076) - Official FINRA app
 - [Achievable](https://apps.apple.com/us/app/achievable-test-prep/id1556955923) - Practice questions (free trial)
+- [Savvy SIE](https://savvysie.com/) - Free practice questions with explanations, 110 lessons free to read online and a full-length timed practice exam, on the web or Android (an optional $9.99 Pass for 12 months unlocks unlimited timed exams)
 
 ---
 
