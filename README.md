@@ -84,6 +84,7 @@ Practice tests and question banks:
 | [Kaplan Free Quiz](https://www.kaplanfinancial.com/resources/free-practice-quiz) | 10 | Yes | No |
 | [Achievable Free Trial](https://achievable.me/exams/sie) | Limited | Yes | Trial only |
 | [Quizlet SIE Questions](https://quizlet.com/subject/sie-exam/) | Varies | Community | Yes |
+| [ExamGuide SIE Practice Test](https://examguide.app/en/sie-exam/practice-test/) | 10 free (900 in paid bank) | Yes | No |
 
 ---
 
@@ -135,6 +136,8 @@ Quick reference guides for last-minute review:
 | **Order Types** | Market, Limit, Stop, Stop-Limit |
 | **Account Types** | Cash, Margin, Discretionary, Fiduciary |
 | **Prohibited Activities** | Churning, Front-running, Insider trading, Market manipulation |
+
+- [ExamGuide printable SIE cheat sheet](https://examguide.app/en/sie-exam/cheat-sheet/) - Free 2-page summary of key numbers, rules and formulas for all four sections; prints on Letter or A4, no signup
 
 ---
 
